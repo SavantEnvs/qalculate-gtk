@@ -1,0 +1,9 @@
+project: savantenvs/qalculate-gtk
+target: fuzz_gtk_cfg
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_gtk_cfg/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_gtk_cfg
+    libfuzzer: true
+    timeout: 10
